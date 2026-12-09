@@ -339,3 +339,116 @@ main {
     color: #fff;
     font-weight: bold;
 }
+/*mobile reponsiveness*/
+
+@media (max-width: 900px) {
+    header {
+        padding: 1rem 2rem;
+    }
+    nav {
+        gap: 1.25rem;
+        margin-left: 0;
+    }
+    .content {
+        margin-left: 4%;
+    }
+    .robot-3d {
+        width: min(78vw, 760px);
+        height: min(78vw, 760px);
+        right: -12%;
+        opacity: 0.85;
+    }
+    .table-container {
+        width: 100%;
+        padding: 0 1rem;
+    }
+}
+@media (max-width: 600px) {
+    .container {
+        padding: 0 1rem;
+    }
+    header {
+        padding: 1rem 0.25rem;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+    header h1 {
+        font-size: clamp(1.7rem, 8vw, 2.4rem);
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
+        margin: 0;
+    }
+    nav a {
+        font-size: 0.85rem;
+    }
+    .btn-signing {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+    main {
+        min-height: auto;
+        padding: 3rem 0 2rem;
+    }
+    .content {
+        max-width: 100%;
+        margin: 0;
+        padding: 0 0.25rem;
+    }
+    .tag-box {
+        width: min(18rem, 100%);
+    }
+    .content h1 {
+        font-size: clamp(2rem, 10vw, 3rem);
+        letter-spacing: 0.04em;
+        overflow-wrap: anywhere;
+    }
+    .description {
+        font-size: 1rem;
+        letter-spacing: 0.02em;
+    }
+    .buttons {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+    .btn-get-started,
+    .btn-signing-main {
+        font-size: 1rem;
+        padding: 0.65rem 1.1rem;
+    }
+    .robot-3d {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: min(90vw, 420px);
+        max-width: 100%;
+        right: auto;
+        top: auto;
+        bottom: auto;
+        margin: 1rem auto 0;
+        opacity: 1;
+    }
+    .table-container {
+        padding: 0 0.5rem;
+        overflow-x: auto;
+    }
+    .game-table {
+        min-width: 620px;
+    }
+    .game-table thead th,
+    .game-table tbody td {
+        padding: 0.7rem;
+        font-size: 0.85rem;
+    }
+    .btn {
+        transform: none;
+        right: auto;
+        top: auto;
+        max-width: 100%;
+        padding: 12px 24px;
+    }
+}
